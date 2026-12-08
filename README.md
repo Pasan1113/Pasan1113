@@ -174,7 +174,7 @@ expenses, accounts and transfers.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pasan1113&theme=tokyonight" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pasan1113&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
 
 <p align="center">
