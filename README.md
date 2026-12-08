@@ -191,8 +191,9 @@ expenses, accounts and transfers.
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pasan1113&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity" />
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pasan1113&theme=tokyonight" width="100%" alt="Contribution Activity" />
+</p>
 ---
 
 ## 🤝 Connect with Me
