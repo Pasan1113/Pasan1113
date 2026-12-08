@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Pasan Madushanka" width="100%" />
+</p>
 # 👋 Hi there, I'm Pasan Madushanka!
 
 🎓 I'm a Computer Science student at the **University of Ruhuna**, passionate about software development and problem-solving.  
