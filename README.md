@@ -174,13 +174,20 @@ expenses, accounts and transfers.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Pasan1113&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Pasan1113&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pasan1113&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pasan1113&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pasan1113&theme=tokyonight" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pasan1113&theme=tokyonight" />
 </p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pasan1113&theme=tokyonight" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Pasan1113&theme=tokyonight&utcOffset=5.5" />
+</p>
+
+---
 
 ## 📈 Contribution Activity
 
